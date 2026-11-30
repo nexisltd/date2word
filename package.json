@@ -23,14 +23,14 @@
   "author": "Team Nexis",
   "license": "MIT",
   "dependencies": {
-    "number-to-words": "^1.2.4"
+    "number-to-words": "^1.2.5"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.26.2",
-    "@types/node": "^22.0.0",
+    "@changesets/cli": "^2.31.1",
+    "@types/node": "^22.20.7",
     "@types/number-to-words": "^1.2.1",
-    "tsup": "^8.0.0",
-    "typescript": "^5.2.2",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
     "vitest": "^4.1.12"
   },
   "repository": {
