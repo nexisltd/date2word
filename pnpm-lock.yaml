@@ -14,8 +14,8 @@ devDependencies:
     specifier: ^2.26.2
     version: 2.27.11
   '@types/node':
-    specifier: ^22.0.0
-    version: 22.10.2
+    specifier: ^26.0.0
+    version: 26.6.11
   '@types/number-to-words':
     specifier: ^1.2.1
     version: 1.2.3
@@ -27,7 +27,7 @@ devDependencies:
     version: 5.7.2
   vitest:
     specifier: ^4.1.12
-    version: 4.1.12(@types/node@22.10.2)(vite@8.3.6)
+    version: 4.1.12(@types/node@26.6.11)(vite@8.3.6)
 
 packages:
 
@@ -854,10 +854,10 @@ packages:
     resolution: {integrity: sha512-J8xLz7q2OFulZ2cyGTLE1TbbZcjpno7FaN6zdJNrgAdrJ+DZzh/uFR6YrTb4C+nXakvud8Q4+rbhoIWlYQbUFQ==}
     dev: true
 
-  /@types/node@22.10.2:
-    resolution: {integrity: sha512-Xxr6BBRCAOQixvonOye19wnzyDiUtTeqldOOmj3CkeblonbccA12PFwlufvRdrpjXxqnmUaeiU5EOA+7s5diUQ==}
+  /@types/node@26.6.11:
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
     dependencies:
-      undici-types: 6.20.0
+      undici-types: 8.9.0
     dev: true
 
   /@types/number-to-words@1.2.3:
@@ -889,7 +889,7 @@ packages:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
-      vite: 8.3.6(@types/node@22.10.2)(esbuild@0.24.2)
+      vite: 8.3.6(@types/node@26.6.11)(esbuild@0.24.2)
     dev: true
 
   /@vitest/pretty-format@4.1.12:
@@ -2102,8 +2102,8 @@ packages:
     hasBin: true
     dev: true
 
-  /undici-types@6.20.0:
-    resolution: {integrity: sha512-Ny6QZ2Nju20vw1SRHe3d9jVu6gJ+4e3+MMpqu7pqE5HT6WsTSlce++GQmK5UXS8mzV8DSYHrQH+Xrf2jVcuKNg==}
+  /undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
     dev: true
 
   /universalify@0.1.2:
@@ -2111,7 +2111,7 @@ packages:
     engines: {node: '>= 4.0.0'}
     dev: true
 
-  /vite@8.3.6(@types/node@22.10.2)(esbuild@0.24.2):
+  /vite@8.3.6(@types/node@26.6.11)(esbuild@0.24.2):
     resolution: {integrity: sha512-UI7dK29NnS54Fk+mmo7o+jI6U8Fp7hDl+X5Q1k45WH+d4dSlbLVUETGQ+hfkNgvLQGyoElPj837nZyv4MBc0VA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
@@ -2154,7 +2154,7 @@ packages:
       yaml:
         optional: true
     dependencies:
-      '@types/node': 22.10.2
+      '@types/node': 26.6.11
       esbuild: 0.24.2
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -2165,7 +2165,7 @@ packages:
       fsevents: 2.3.3
     dev: true
 
-  /vitest@4.1.12(@types/node@22.10.2)(vite@8.3.6):
+  /vitest@4.1.12(@types/node@26.6.11)(vite@8.3.6):
     resolution: {integrity: sha512-5eWdz2yb3ajxWF3C8C4TjkXl7FGm3n2E/VlazALrQHzK7nYMSGFnCZto0bbPNl77AwkOZVLk0YnBAejUu0NiWA==}
     engines: {node: ^20.0.0 || ^22.0.0 || >=24.0.0}
     hasBin: true
@@ -2206,7 +2206,7 @@ packages:
       jsdom:
         optional: true
     dependencies:
-      '@types/node': 22.10.2
+      '@types/node': 26.6.11
       '@vitest/expect': 4.1.12
       '@vitest/mocker': 4.1.12(vite@8.3.6)
       '@vitest/pretty-format': 4.1.12
@@ -2225,7 +2225,7 @@ packages:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 8.3.6(@types/node@22.10.2)(esbuild@0.24.2)
+      vite: 8.3.6(@types/node@26.6.11)(esbuild@0.24.2)
       why-is-node-running: 2.3.0
     transitivePeerDependencies:
       - msw
