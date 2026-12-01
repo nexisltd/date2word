@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@changesets/cli": "^2.26.2",
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.0.0",
     "@types/number-to-words": "^1.2.1",
     "tsup": "^8.0.0",
     "typescript": "^5.2.2",
