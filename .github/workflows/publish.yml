@@ -15,17 +15,17 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - uses: actions/checkout@v4
-            - uses: pnpm/action-setup@v2
+            - uses: pnpm/action-setup@v6
               with:
                   version: 8.9.1
             - uses: actions/setup-node@v4
               with:
-                  node-version: 22.23.5
+                  node-version: 26.14.0
                   cache: "pnpm"
             - run: pnpm install --frozen-lockfile
             - name: Create Release Pull Request or Publish
               id: changesets
-              uses: changesets/action@v1
+              uses: changesets/action@v2.1.2
               with:
                   publish: pnpm run release
               env:
