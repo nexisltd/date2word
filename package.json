@@ -30,7 +30,7 @@
     "@types/node": "^26.6.11",
     "@types/number-to-words": "^1.2.1",
     "tsup": "^9.0.0",
-    "typescript": "^5.2.2",
+    "typescript": "^7.0.0",
     "vitest": "^5.1.2"
   },
   "repository": {
